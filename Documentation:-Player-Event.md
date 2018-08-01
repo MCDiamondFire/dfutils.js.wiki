@@ -1,6 +1,11 @@
 # Player Events
 ## Used to execute code when a player does something or when something happens to a player.
 
+**Syntax**
+```javascript
+player.on(event, funcion);
+```
+
 **Sample Code**
 ```javascript
 const plot = require("dfutils.js");
