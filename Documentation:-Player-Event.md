@@ -1,7 +1,5 @@
-# Events
-
-## Player Events
-### Used to execute code when a player does something or when something happens to a player.
+# Player Events
+## Used to execute code when a player does something or when something happens to a player.
 
 **Sample Code**
 ```javascript
@@ -134,3 +132,43 @@ Executes code when a player breaks a block.
 **Pickup Item**
 
 Executes code when a player picks up an item.
+
+
+**Drop Item**
+
+Executes code when a player drops an item.
+
+
+**Consume**
+
+Executes code when a player eats or drinks an item.
+
+
+**Swap Hands**
+
+Executes code when a player swaps an item or hands between their main hand and off hand.
+
+
+**Change Slot**
+
+Executes code when a player changes their hotbar slot.
+
+
+**Sprint**
+
+Executes code when a player starts sprinting.
+
+
+**StopSprint**
+
+Executes code when a player stops sprinting.
+
+
+**Walk**
+
+Executes code when a player moves forward or backward by one block.
+
+
+**FallDamage**
+
+Executes code when a player takes fall damage.
