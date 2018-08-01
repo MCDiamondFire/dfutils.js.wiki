@@ -11,3 +11,7 @@ Dfutils.js is a [Node module](https://nodejs.org/api/modules.html) used to creat
 3. Create a file named whatever you specified in the `entry point` field (index.js by default)
 4. Download dfutils.js with `npm i dfutils.js`
 5. In the file you created, type `const plot = require("dfutils.js");` to import the module
+
+## Documentation
+
+[Player Event](https://github.com/MCDiamondFire/dfutils.js/wiki/Documentation:-Player-Event)
