@@ -17,3 +17,5 @@ Dfutils.js is a [Node module](https://nodejs.org/api/modules.html) used to creat
 [Player Event](https://github.com/MCDiamondFire/dfutils.js/wiki/Documentation:-Player-Event)
 
 [If Player](https://github.com/MCDiamondFire/dfutils.js/wiki/Documentation:-If-Player)
+
+*Documentation taken from the item lores made by homchom*
