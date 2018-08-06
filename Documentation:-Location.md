@@ -3,12 +3,12 @@
 
 **Syntax**
 ```javascript
-new plot.Location(x, y, z);
+plot.Location(x, y, z);
 ```
 
 **Example**
 ```javascript
-player.teleport(new plot.Location(0, 50, 0));
+player.teleport(plot.Location(0, 50, 0));
 ```
 
 ### Methods
