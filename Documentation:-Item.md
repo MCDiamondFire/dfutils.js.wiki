@@ -3,12 +3,12 @@
 
 **Syntax**
 ```javascript
-new plot.Item(blockname);
+plot.Item(blockname);
 ```
 
 **Sample Code**
 ```javascript
-new plot.Item("wool").setDamage(14).setAmount(32).setTag({ display: { Name: "&cRed Wool" } });
+player.giveItem(plot.Item("wool").setDamage(14).setAmount(32).setTag({ display: { Name: "&cRed Wool" } }));
 ```
 
 ### Methods
