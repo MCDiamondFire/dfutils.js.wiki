@@ -1,4 +1,4 @@
-* [Home](https://github.com/MCDiamondFire/dfutils.js/wiki)
+* [Welcome](https://github.com/MCDiamondFire/dfutils.js/wiki)
 * Documentations
   * [Player Event](https://github.com/MCDiamondFire/dfutils.js/wiki/Player-Event)
   * [If Player](https://github.com/MCDiamondFire/dfutils.js/wiki/If-Player)
