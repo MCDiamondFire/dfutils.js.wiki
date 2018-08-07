@@ -1,5 +1,3 @@
-# Welcome to dfutils.js!
-
 ## Introduction
 
 Dfutils.js is a [Node module](https://nodejs.org/api/modules.html) used to create plots for the [Minecraft](https://minecraft.net) server [MCDiamondFire.com](mcdiamondfire.com). It requires you to have the [DiamondFire Utilities mod](https://discord.gg/TqMYNCy) by [K_Sasha](https://github.com/KSashaDF) downloaded. You also need [Minecraft Forge](files.minecraftforge.net) installed in order to run the mod.
